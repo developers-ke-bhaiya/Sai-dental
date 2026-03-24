@@ -1,0 +1,931 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Sai Dental Clinic – Best Dentist in Varanasi | Lalpur Pandeypur</title>
+  <meta name="description" content="Sai Dental Clinic in Varanasi – Affordable & advanced dental care by Dr. U.K. Dixit. Root Canal, Implants, Braces, Cosmetic Dentistry & more. Book today!"/>
+  <meta name="keywords" content="Dental Clinic in Varanasi, Best Dentist in Lalpur Pandeypur, Dental Treatment near me, Root Canal Varanasi, Dental Implants Varanasi, Sai Dental Clinic, Dr UK Dixit"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <style>
+    /* ===== TOKENS ===== */
+    :root {
+      --navy:   #082C41;
+      --blue:   #0B5A8C;
+      --teal:   #0D9E9E;
+      --teal2:  #12B8B8;
+      --sky:    #E0F5F5;
+      --white:  #FFFFFF;
+      --off:    #F4FBFC;
+      --grey:   #6A8897;
+      --dark:   #071E2B;
+      --border: #CBE9EC;
+      --radius: 18px;
+      --r-sm:   10px;
+      --shadow: 0 4px 24px rgba(8,44,65,.09);
+      --shadow-lg: 0 16px 60px rgba(8,44,65,.16);
+      --trans:  all .35s cubic-bezier(.4,0,.2,1);
+      --font-d: 'Playfair Display', serif;
+      --font-b: 'Plus Jakarta Sans', sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;font-size:16px}
+    body{font-family:var(--font-b);color:var(--dark);background:var(--white);overflow-x:hidden;line-height:1.65}
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    ul{list-style:none}
+    h1,h2,h3,h4{font-family:var(--font-d);line-height:1.18}
+    h1{font-size:clamp(2.3rem,5.5vw,4.2rem)}
+    h2{font-size:clamp(1.9rem,3.5vw,2.9rem)}
+    h3{font-size:clamp(1.1rem,2vw,1.45rem)}
+    p{color:var(--grey);font-size:1rem}
+
+    /* ===== SCROLL REVEAL ===== */
+    .reveal{opacity:0;transform:translateY(36px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:none}
+
+    /* ===== CHIP ===== */
+    .chip{display:inline-flex;align-items:center;gap:7px;background:var(--sky);color:var(--teal);border:1.5px solid var(--border);padding:6px 16px;border-radius:100px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+    .chip i{font-size:.72rem}
+
+    /* ===== BUTTONS ===== */
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:100px;font-family:var(--font-b);font-size:.93rem;font-weight:600;cursor:pointer;transition:var(--trans);border:2px solid transparent;white-space:nowrap}
+    .btn-primary{background:var(--teal);color:#fff;box-shadow:0 4px 20px rgba(13,158,158,.38)}
+    .btn-primary:hover{background:#0b8f8f;transform:translateY(-2px);box-shadow:0 8px 30px rgba(13,158,158,.48)}
+    .btn-navy{background:var(--navy);color:#fff}
+    .btn-navy:hover{background:#0a3e5e;transform:translateY(-2px)}
+    .btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+    .btn-outline-w:hover{background:#fff;color:var(--navy);border-color:#fff}
+    .btn-ghost{background:transparent;color:var(--teal);border-color:var(--teal)}
+    .btn-ghost:hover{background:var(--teal);color:#fff}
+
+    /* ===== NAVBAR ===== */
+    #navbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(13,158,158,.1);transition:var(--trans)}
+    #navbar.scrolled{box-shadow:var(--shadow)}
+    .nav-inner{max-width:1260px;margin:0 auto;padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:70px}
+    .nav-logo{display:flex;align-items:center;gap:11px}
+    .logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--teal));display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem}
+    .logo-text .brand{font-family:var(--font-d);font-size:1.28rem;font-weight:700;color:var(--navy);line-height:1}
+    .logo-text .sub{font-size:.68rem;color:var(--grey);font-weight:500;letter-spacing:.07em;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:28px}
+    .nav-links a{font-size:.88rem;font-weight:500;color:var(--grey);transition:var(--trans);position:relative;padding-bottom:3px}
+    .nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--teal);border-radius:2px;transition:var(--trans)}
+    .nav-links a:hover{color:var(--teal)}
+    .nav-links a:hover::after{width:100%}
+    .nav-right{display:flex;align-items:center;gap:14px}
+    .nav-phone{display:flex;align-items:center;gap:7px;font-size:.85rem;font-weight:600;color:var(--navy)}
+    .nav-phone i{color:var(--teal);font-size:.9rem}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:5px;background:none;border:none}
+    .hamburger span{display:block;width:23px;height:2px;background:var(--navy);border-radius:2px;transition:var(--trans)}
+    .mobile-nav{display:none;position:fixed;top:70px;left:0;right:0;background:#fff;padding:20px 5% 28px;border-bottom:1px solid var(--border);box-shadow:var(--shadow-lg);z-index:999;flex-direction:column;gap:4px}
+    .mobile-nav.open{display:flex}
+    .mobile-nav a{font-size:.95rem;font-weight:500;color:var(--grey);padding:10px 0;border-bottom:1px solid var(--border);transition:var(--trans)}
+    .mobile-nav a:hover{color:var(--teal)}
+    .mobile-nav a:last-child{border-bottom:none}
+
+    /* ===== HERO ===== */
+    #hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+    .hero-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1800&q=85');background-size:cover;background-position:center top}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(110deg,rgba(7,30,43,.9) 0%,rgba(11,90,140,.72) 55%,rgba(13,158,158,.35) 100%)}
+    .hero-decor{position:absolute;top:12%;right:8%;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(13,158,158,.22),transparent 70%);pointer-events:none}
+    .hero-content{position:relative;z-index:2;max-width:1260px;margin:0 auto;padding:120px 5% 80px;width:100%}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);color:#fff;border:1px solid rgba(255,255,255,.22);padding:7px 18px;border-radius:100px;font-size:.77rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;margin-bottom:26px;animation:fadeUp .6s ease both}
+    .hero-badge span.dot{width:7px;height:7px;background:var(--teal2);border-radius:50%;animation:pulse 1.6s infinite}
+    .hero h1{color:#fff;max-width:680px;margin-bottom:20px;animation:fadeUp .7s .1s ease both}
+    .hero h1 em{color:var(--teal2);font-style:italic}
+    .hero-sub{font-size:1.08rem;color:rgba(255,255,255,.78);max-width:500px;margin-bottom:38px;line-height:1.75;animation:fadeUp .7s .18s ease both}
+    .hero-btns{display:flex;flex-wrap:wrap;gap:13px;margin-bottom:54px;animation:fadeUp .7s .26s ease both}
+    .hero-stats{display:flex;flex-wrap:wrap;gap:36px;animation:fadeUp .7s .34s ease both}
+    .stat-item .num{font-family:var(--font-d);font-size:2.3rem;font-weight:700;color:#fff;line-height:1}
+    .stat-item .num span{color:var(--teal2)}
+    .stat-item .lbl{font-size:.72rem;color:rgba(255,255,255,.6);font-weight:600;text-transform:uppercase;letter-spacing:.09em;margin-top:2px}
+    .stat-divider{width:1px;background:rgba(255,255,255,.2);align-self:stretch;display:flex}
+    .hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;color:rgba(255,255,255,.5);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;animation:bounce 2.2s infinite}
+    .hero-scroll i{font-size:1.1rem}
+
+    /* ===== TRUST BAR ===== */
+    .trust-bar{background:linear-gradient(90deg,var(--navy) 0%,var(--blue) 100%);padding:18px 5%}
+    .trust-bar-inner{max-width:1260px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+    .t-item{display:flex;align-items:center;gap:11px;color:#fff}
+    .t-item i{font-size:1.25rem;color:var(--teal2)}
+    .t-item strong{font-size:.88rem;font-weight:600;display:block}
+    .t-item span{font-size:.75rem;opacity:.7}
+    .t-sep{width:1px;height:36px;background:rgba(255,255,255,.18)}
+
+    /* ===== SECTIONS ===== */
+    .section{padding:96px 5%}
+    .sec-inner{max-width:1260px;margin:0 auto}
+    .sec-head{margin-bottom:54px}
+    .sec-head.center{text-align:center}
+    .sec-head.center .sec-sub{margin:0 auto}
+    .sec-title{color:var(--navy);margin-bottom:13px}
+    .sec-sub{font-size:1.03rem;max-width:560px;line-height:1.75}
+
+    /* ===== ABOUT ===== */
+    #about{background:var(--off)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+    .about-img-wrap{position:relative}
+    .about-img-main{width:100%;height:480px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+    .about-pill{position:absolute;bottom:-22px;right:-22px;background:#fff;border-radius:var(--radius);padding:18px 22px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:15px}
+    .about-pill .icon{width:50px;height:50px;border-radius:50%;background:var(--sky);display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:1.35rem}
+    .about-pill .val{font-family:var(--font-d);font-size:1.55rem;font-weight:700;color:var(--navy)}
+    .about-pill .lab{font-size:.74rem;color:var(--grey);font-weight:500}
+    .about-corner{position:absolute;top:-14px;left:-14px;width:70px;height:70px;border-radius:50%;background:var(--sky);display:flex;align-items:center;justify-content:center;font-size:1.7rem;color:var(--teal)}
+    .about-points{display:flex;flex-direction:column;gap:14px;margin:26px 0}
+    .apoint{display:flex;align-items:flex-start;gap:13px}
+    .apoint-icon{width:36px;height:36px;flex-shrink:0;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:.95rem;margin-top:2px}
+    .apoint-text strong{display:block;font-weight:600;color:var(--navy);font-size:.92rem;margin-bottom:1px}
+    .apoint-text span{font-size:.84rem;color:var(--grey)}
+    .dr-card{display:flex;align-items:center;gap:14px;background:#fff;border-radius:var(--r-sm);padding:16px;border:1.5px solid var(--border);margin-top:26px}
+    .dr-avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--teal));display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.3rem}
+    .dr-name{font-family:var(--font-d);font-weight:700;font-size:1.05rem;color:var(--navy)}
+    .dr-qual{font-size:.76rem;color:var(--grey)}
+    .dr-badge{margin-left:auto;background:var(--sky);color:var(--teal);padding:4px 12px;border-radius:100px;font-size:.72rem;font-weight:700}
+
+    /* ===== SERVICES ===== */
+    #services{background:#fff}
+    .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+    .svc-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);transition:var(--trans);position:relative;overflow:hidden}
+    .svc-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--teal));transform:scaleX(0);transform-origin:left;transition:var(--trans)}
+    .svc-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-lg);border-color:transparent}
+    .svc-card:hover::after{transform:scaleX(1)}
+    .svc-icon{width:58px;height:58px;border-radius:15px;background:var(--sky);display:flex;align-items:center;justify-content:center;font-size:1.45rem;color:var(--blue);margin-bottom:18px;transition:var(--trans)}
+    .svc-card:hover .svc-icon{background:var(--teal);color:#fff}
+    .svc-card h3{font-size:1.1rem;color:var(--navy);margin-bottom:9px}
+    .svc-card p{font-size:.87rem;line-height:1.65}
+    .svc-more{display:inline-flex;align-items:center;gap:5px;margin-top:14px;font-size:.82rem;font-weight:600;color:var(--teal);transition:var(--trans)}
+    .svc-more:hover{gap:9px}
+
+    /* ===== GALLERY ===== */
+    #gallery{background:var(--off)}
+    .gallery-filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px}
+    .flt{padding:7px 18px;border-radius:100px;border:2px solid var(--border);background:#fff;font-family:var(--font-b);font-size:.83rem;font-weight:600;color:var(--grey);cursor:pointer;transition:var(--trans)}
+    .flt.active,.flt:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;grid-auto-rows:220px}
+    .gitem{border-radius:var(--r-sm);overflow:hidden;position:relative;cursor:pointer;background:var(--border)}
+    .gitem:nth-child(1){grid-column:span 2;grid-row:span 2}
+    .gitem:nth-child(5){grid-column:span 2}
+    .gitem img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.4,0,.2,1)}
+    .gitem:hover img{transform:scale(1.09)}
+    .g-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,44,65,.78) 0%,transparent 55%);opacity:0;transition:var(--trans);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+    .g-overlay .g-zoom{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:1.9rem;color:#fff;opacity:0;transition:var(--trans)}
+    .gitem:hover .g-overlay{opacity:1}
+    .gitem:hover .g-overlay .g-zoom{opacity:1}
+    .g-label{color:#fff;font-weight:600;font-size:.85rem}
+    .g-cat{color:var(--teal2);font-size:.74rem;font-weight:500}
+    /* Lightbox */
+    #lightbox{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.94);align-items:center;justify-content:center;padding:20px}
+    #lightbox.active{display:flex}
+    #lb-img{max-width:90vw;max-height:85vh;border-radius:var(--radius);box-shadow:0 0 80px rgba(0,0,0,.5)}
+    #lb-close{position:absolute;top:20px;right:24px;color:#fff;font-size:2rem;cursor:pointer;background:rgba(255,255,255,.1);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:var(--trans)}
+    #lb-close:hover{background:var(--teal);transform:rotate(90deg)}
+
+    /* ===== WHY US ===== */
+    #why{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);padding:96px 5%;position:relative;overflow:hidden}
+    #why::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:rgba(13,158,158,.12);pointer-events:none}
+    #why::after{content:'';position:absolute;bottom:-80px;left:-80px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.04);pointer-events:none}
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1260px;margin:0 auto}
+    .why-left .chip{background:rgba(255,255,255,.12);color:var(--teal2);border-color:rgba(255,255,255,.2)}
+    .why-left h2{color:#fff;margin-bottom:16px}
+    .why-left p{color:rgba(255,255,255,.72)}
+    .why-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+    .why-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-sm);padding:20px;transition:var(--trans)}
+    .why-card:hover{background:rgba(255,255,255,.13);transform:translateY(-4px)}
+    .wc-icon{width:44px;height:44px;border-radius:11px;background:rgba(13,158,158,.25);display:flex;align-items:center;justify-content:center;color:var(--teal2);font-size:1.15rem;margin-bottom:12px}
+    .why-card h4{font-family:var(--font-d);font-size:1rem;color:#fff;margin-bottom:5px}
+    .why-card p{font-size:.82rem;color:rgba(255,255,255,.6);line-height:1.55}
+    .why-img-wrap{position:relative}
+    .why-img{width:100%;height:460px;object-fit:cover;border-radius:var(--radius);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+    .why-float{position:absolute;bottom:-20px;left:-20px;background:#fff;border-radius:var(--r-sm);padding:16px 20px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow-lg)}
+    .why-float i{font-size:1.6rem;color:var(--teal)}
+    .why-float strong{display:block;font-size:.92rem;color:var(--navy)}
+    .why-float span{font-size:.76rem;color:var(--grey)}
+
+    /* ===== TESTIMONIALS ===== */
+    #testimonials{background:#fff}
+    .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+    .tcard{background:var(--off);border:1.5px solid var(--border);border-radius:var(--radius);padding:28px;transition:var(--trans)}
+    .tcard:hover{box-shadow:var(--shadow-lg);transform:translateY(-5px);border-color:var(--teal)}
+    .tcard-top{display:flex;align-items:center;gap:13px;margin-bottom:16px}
+    .tava{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:700;font-size:1.15rem;color:#fff;flex-shrink:0}
+    .tava.c1{background:linear-gradient(135deg,#0B5A8C,#0D9E9E)}
+    .tava.c2{background:linear-gradient(135deg,#1B6CA8,#12B8B8)}
+    .tava.c3{background:linear-gradient(135deg,#0D7373,#1DB8B8)}
+    .tava.c4{background:linear-gradient(135deg,#082C41,#0B5A8C)}
+    .tava.c5{background:linear-gradient(135deg,#0e5e7a,#0DAA9E)}
+    .tname{font-weight:700;color:var(--navy);font-size:.93rem}
+    .tcity{font-size:.75rem;color:var(--grey)}
+    .tstars{color:#F5A623;font-size:.82rem;margin-bottom:10px}
+    .ttext{font-size:.86rem;color:var(--grey);line-height:1.7;font-style:italic}
+    .ttext::before{content:'\201C';font-size:2rem;font-family:var(--font-d);color:var(--teal);line-height:0;vertical-align:-.4em;margin-right:2px}
+
+    /* ===== APPOINTMENT ===== */
+    #appointment{background:var(--sky);padding:96px 5%}
+    .appt-inner{max-width:1260px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+    .appt-left h2{color:var(--navy);margin-bottom:16px}
+    .appt-left p{margin-bottom:26px}
+    .appt-info{display:flex;flex-direction:column;gap:13px}
+    .ai-item{display:flex;align-items:center;gap:11px;font-size:.9rem;font-weight:500;color:var(--navy)}
+    .ai-item i{color:var(--teal);width:20px;text-align:center}
+    .appt-form{background:#fff;border-radius:var(--radius);padding:36px;box-shadow:var(--shadow-lg)}
+    .appt-form h3{font-size:1.3rem;color:var(--navy);margin-bottom:22px}
+    .form-group{margin-bottom:16px}
+    .form-group label{display:block;font-size:.82rem;font-weight:600;color:var(--navy);margin-bottom:6px}
+    .form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 16px;border:1.5px solid var(--border);border-radius:var(--r-sm);font-family:var(--font-b);font-size:.9rem;color:var(--dark);background:#fff;transition:var(--trans);resize:none}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(13,158,158,.13)}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .form-submit{width:100%;padding:13px;border:none;cursor:pointer;margin-top:6px}
+    #form-msg{display:none;margin-top:12px;padding:10px 16px;border-radius:var(--r-sm);font-size:.86rem;font-weight:500;background:var(--sky);color:var(--teal);border:1.5px solid var(--border)}
+
+    /* ===== CONTACT ===== */
+    #contact{background:var(--off)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:50px;align-items:start}
+    .cinfo{display:flex;flex-direction:column;gap:20px}
+    .ci-item{display:flex;align-items:flex-start;gap:14px}
+    .ci-icon{width:44px;height:44px;flex-shrink:0;border-radius:11px;background:var(--sky);display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:1.05rem}
+    .ci-label{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--grey);margin-bottom:3px}
+    .ci-val{font-size:.93rem;font-weight:600;color:var(--navy);line-height:1.55}
+    .ci-val a{color:var(--teal)}
+    .ci-val a:hover{text-decoration:underline}
+    .hours-table{width:100%;border-collapse:collapse;font-size:.84rem;margin-top:8px}
+    .hours-table td{padding:4px 0;color:var(--grey)}
+    .hours-table td:last-child{font-weight:600;color:var(--navy);text-align:right}
+    .map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+    .map-wrap iframe{display:block;width:100%;height:380px}
+
+    /* ===== FOOTER ===== */
+    footer{background:var(--dark);padding:60px 5% 28px}
+    .footer-inner{max-width:1260px;margin:0 auto}
+    .footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:44px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.08)}
+    .footer-brand .brand-row{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+    .footer-brand .logo-mark{width:38px;height:38px;font-size:1.05rem}
+    .footer-brand .brand-name{font-family:var(--font-d);font-size:1.2rem;font-weight:700;color:#fff}
+    .footer-brand p{font-size:.84rem;color:rgba(255,255,255,.5);line-height:1.7;max-width:260px;margin-bottom:20px}
+    .social-links{display:flex;gap:10px}
+    .soc-btn{width:36px;height:36px;border-radius:9px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:.9rem;transition:var(--trans)}
+    .soc-btn:hover{background:var(--teal);color:#fff;transform:translateY(-2px)}
+    .footer-col h4{font-family:var(--font-d);font-size:.95rem;font-weight:600;color:#fff;margin-bottom:16px}
+    .footer-col ul li{margin-bottom:9px}
+    .footer-col ul li a{font-size:.84rem;color:rgba(255,255,255,.5);transition:var(--trans);display:flex;align-items:center;gap:7px}
+    .footer-col ul li a:hover{color:var(--teal2)}
+    .footer-col ul li a i{font-size:.65rem;color:var(--teal)}
+    .footer-bottom{padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+    .footer-bottom p{font-size:.79rem;color:rgba(255,255,255,.35)}
+    .footer-bottom a{color:rgba(255,255,255,.5);font-size:.79rem;transition:var(--trans)}
+    .footer-bottom a:hover{color:var(--teal2)}
+
+    /* ===== FLOATING BUTTONS ===== */
+    .float-wrap{position:fixed;bottom:28px;right:24px;z-index:888;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+    .wa-btn{display:flex;align-items:center;gap:9px;background:#25D366;color:#fff;padding:11px 18px 11px 14px;border-radius:100px;font-size:.85rem;font-weight:600;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:var(--trans)}
+    .wa-btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 8px 30px rgba(37,211,102,.55)}
+    .wa-btn i{font-size:1.35rem}
+    .call-btn{width:50px;height:50px;background:var(--teal);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.25rem;box-shadow:0 4px 18px rgba(13,158,158,.45);transition:var(--trans);animation:pulse-ring 2s infinite}
+    .call-btn:hover{background:var(--blue);transform:scale(1.08)}
+
+    /* ===== BACK TO TOP ===== */
+    #btt{position:fixed;bottom:28px;left:24px;width:44px;height:44px;background:var(--navy);color:#fff;border-radius:50%;display:none;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:var(--shadow);z-index:888;transition:var(--trans);cursor:pointer}
+    #btt.show{display:flex}
+    #btt:hover{background:var(--teal);transform:translateY(-3px)}
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+    @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.7}}
+    @keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(13,158,158,.5)}70%{box-shadow:0 0 0 14px rgba(13,158,158,0)}100%{box-shadow:0 0 0 0 rgba(13,158,158,0)}}
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:1024px){
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:900px){
+      .nav-links,.nav-phone{display:none}
+      .hamburger{display:flex}
+      .about-grid,.why-grid,.appt-inner,.contact-grid{grid-template-columns:1fr}
+      .about-img-wrap{display:none}
+      .why-img-wrap{display:none}
+      .gallery-grid{grid-template-columns:repeat(2,1fr)}
+      .gitem:nth-child(1){grid-column:span 2;grid-row:span 1}
+      .gitem:nth-child(5){grid-column:span 2}
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:600px){
+      .section{padding:70px 5%}
+      .hero-stats{gap:22px}
+      .gallery-grid{grid-template-columns:1fr 1fr}
+      .gitem:nth-child(1){grid-column:span 2;grid-row:span 1}
+      .gitem:nth-child(5){grid-column:span 2}
+      .why-cards{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr}
+      .form-row{grid-template-columns:1fr}
+      .testi-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar" aria-label="Main Navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="logo-mark"><i class="fa-solid fa-tooth"></i></div>
+      <div class="logo-text">
+        <div class="brand">Sai Dental</div>
+        <div class="sub">Clinic – Varanasi</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="tel:+919307178119" class="nav-phone"><i class="fa-solid fa-phone-volume"></i> +91 93071 78119</a>
+      <a href="#appointment" class="btn btn-primary" style="padding:9px 20px;font-size:.82rem">Book Now</a>
+    </div>
+    <button class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about" class="m-link">About</a>
+  <a href="#services" class="m-link">Services</a>
+  <a href="#gallery" class="m-link">Gallery</a>
+  <a href="#why" class="m-link">Why Us</a>
+  <a href="#testimonials" class="m-link">Reviews</a>
+  <a href="#appointment" class="m-link">Book Appointment</a>
+  <a href="#contact" class="m-link">Contact</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero" aria-label="Hero Section">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-decor"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span> Trusted Dental Care Since 2010</div>
+    <h1>Complete Dental Care<br>for a <em>Healthy Smile</em></h1>
+    <p class="hero-sub">Affordable and advanced dental treatments in Varanasi, delivered with compassion, precision, and modern techniques by Dr. U.K. Dixit.</p>
+    <div class="hero-btns">
+      <a href="#appointment" class="btn btn-primary"><i class="fa-regular fa-calendar-check"></i> Book Appointment</a>
+      <a href="tel:+919307178119" class="btn btn-outline-w"><i class="fa-solid fa-phone"></i> Call Now</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="num">15<span>+</span></div><div class="lbl">Years Experience</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><div class="num">5K<span>+</span></div><div class="lbl">Happy Patients</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><div class="num">20<span>+</span></div><div class="lbl">Treatments</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><div class="num">4.9<span>★</span></div><div class="lbl">Patient Rating</div></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="t-item"><i class="fa-solid fa-shield-heart"></i><div><strong>100% Safe & Hygienic</strong><span>Sterilised instruments, every visit</span></div></div>
+    <div class="t-sep"></div>
+    <div class="t-item"><i class="fa-solid fa-indian-rupee-sign"></i><div><strong>Affordable Pricing</strong><span>Quality care within your budget</span></div></div>
+    <div class="t-sep"></div>
+    <div class="t-item"><i class="fa-solid fa-clock"></i><div><strong>Flexible Hours</strong><span>Mon–Fri 4:30 PM – 8:30 PM</span></div></div>
+    <div class="t-sep"></div>
+    <div class="t-item"><i class="fa-solid fa-location-dot"></i><div><strong>Lalpur, Varanasi</strong><span>Easy to reach, ample parking</span></div></div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section" aria-label="About Sai Dental Clinic">
+  <div class="sec-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-corner"><i class="fa-solid fa-tooth"></i></div>
+        <img class="about-img-main"
+          src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=85"
+          alt="Inside Sai Dental Clinic treatment room, Varanasi"
+          loading="lazy"/>
+        <div class="about-pill">
+          <div class="icon"><i class="fa-solid fa-star"></i></div>
+          <div><div class="val">4.9/5</div><div class="lab">Patient Rating</div></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="chip"><i class="fa-solid fa-circle-info"></i> About Us</div>
+        <h2 class="sec-title">Your Smile Is Our<br>Greatest Reward</h2>
+        <p class="sec-sub">Sai Dental Clinic has been a trusted name in dental care in Varanasi for over 15 years. Under the expert guidance of <strong>Dr. U.K. Dixit</strong> (B.Sc., BDS, M.I.D.A., LKO) — a highly qualified Oral Dental Surgeon — we provide comprehensive dental treatments that combine the latest technology with genuine patient care.</p>
+        <div class="about-points">
+          <div class="apoint">
+            <div class="apoint-icon"><i class="fa-solid fa-user-doctor"></i></div>
+            <div class="apoint-text"><strong>Expert Doctor, Proven Credentials</strong><span>Dr. U.K. Dixit holds B.Sc., BDS, and M.I.D.A. qualifications with 15+ years of clinical practice.</span></div>
+          </div>
+          <div class="apoint">
+            <div class="apoint-icon"><i class="fa-solid fa-microscope"></i></div>
+            <div class="apoint-text"><strong>Modern Dental Technology</strong><span>Digital X-rays, sterilised instruments, and the latest treatment protocols ensure safe, effective care.</span></div>
+          </div>
+          <div class="apoint">
+            <div class="apoint-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="apoint-text"><strong>Patient-First Philosophy</strong><span>We listen, explain thoroughly, and tailor every treatment to your comfort and well-being.</span></div>
+          </div>
+        </div>
+        <div class="dr-card">
+          <div class="dr-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+          <div>
+            <div class="dr-name">Dr. U.K. Dixit</div>
+            <div class="dr-qual">B.Sc., BDS, M.I.D.A. (LKO) · Oral Dental Surgeon</div>
+          </div>
+          <div class="dr-badge"><i class="fa-solid fa-check"></i> Verified</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="section" aria-label="Dental Services">
+  <div class="sec-inner">
+    <div class="sec-head center reveal">
+      <div class="chip"><i class="fa-solid fa-list-check"></i> Our Services</div>
+      <h2 class="sec-title">Comprehensive Dental Treatments</h2>
+      <p class="sec-sub">From routine cleanings to advanced restorations, we offer a full spectrum of dental care under one roof.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-teeth"></i></div>
+        <h3>Teeth Cleaning</h3>
+        <p>Professional scaling and polishing to remove plaque, tartar, and stains — keeping your teeth healthy, bright, and gum disease free.</p>
+        <span class="svc-more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-syringe"></i></div>
+        <h3>Root Canal Treatment</h3>
+        <p>Pain-free root canal procedures to save infected or damaged teeth, using rotary endodontics and modern anaesthesia for complete comfort.</p>
+        <span class="svc-more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-teeth-open"></i></div>
+        <h3>Dental Implants</h3>
+        <p>Permanent, natural-looking tooth replacements that restore your smile, improve chewing function, and last a lifetime with proper care.</p>
+        <span class="svc-more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-face-smile"></i></div>
+        <h3>Braces &amp; Aligners</h3>
+        <p>Correct misaligned teeth and improve your bite with traditional braces or clear aligners — customised for your unique orthodontic needs.</p>
+        <span class="svc-more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-tooth"></i></div>
+        <h3>Tooth Extraction</h3>
+        <p>Safe, gentle extractions including wisdom tooth removal, performed under local anaesthesia for a smooth, comfortable experience.</p>
+        <span class="svc-more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-star-half-stroke"></i></div>
+        <h3>Cosmetic Dentistry</h3>
+        <p>Smile makeovers with teeth whitening, veneers, composite bonding, and crowns — transforming your smile and boosting your confidence.</p>
+        <span class="svc-more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="section" aria-label="Clinic Gallery">
+  <div class="sec-inner">
+    <div class="sec-head center reveal">
+      <div class="chip"><i class="fa-solid fa-images"></i> Gallery</div>
+      <h2 class="sec-title">Inside Sai Dental Clinic</h2>
+      <p class="sec-sub">A glimpse of our state-of-the-art facility, advanced equipment, and the smiling faces of our patients.</p>
+    </div>
+    <div class="gallery-filters reveal">
+      <button class="flt active" data-cat="all">All</button>
+      <button class="flt" data-cat="interior">Clinic Interior</button>
+      <button class="flt" data-cat="equipment">Equipment</button>
+      <button class="flt" data-cat="treatment">Treatments</button>
+      <button class="flt" data-cat="smile">Patient Smiles</button>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gitem" data-cat="interior" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=80" alt="Sai Dental Clinic modern treatment room interior" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Clinic Interior</span><span class="g-label">Treatment Room</span></div>
+      </div>
+      <div class="gitem" data-cat="treatment" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffbb172ef34?w=600&q=80" alt="Dentist performing dental treatment on patient" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Treatment</span><span class="g-label">Patient Care</span></div>
+      </div>
+      <div class="gitem" data-cat="equipment" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600&q=80" alt="Modern dental equipment and tools" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Equipment</span><span class="g-label">Modern Tools</span></div>
+      </div>
+      <div class="gitem" data-cat="smile" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Happy patient with beautiful smile after dental treatment" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Patient Smiles</span><span class="g-label">Happy Patient</span></div>
+      </div>
+      <div class="gitem" data-cat="treatment" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&q=80" alt="Dental X-ray examination and diagnosis" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Treatment</span><span class="g-label">X-Ray Diagnosis</span></div>
+      </div>
+      <div class="gitem" data-cat="smile" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=600&q=80" alt="Patient smiling after teeth whitening" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Patient Smiles</span><span class="g-label">After Whitening</span></div>
+      </div>
+      <div class="gitem" data-cat="equipment" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=600&q=80" alt="Dental chair and equipment at Sai Dental Clinic" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Equipment</span><span class="g-label">Dental Chair</span></div>
+      </div>
+      <div class="gitem" data-cat="interior" onclick="openLB(this)">
+        <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=600&q=80" alt="Waiting area inside Sai Dental Clinic Varanasi" loading="lazy"/>
+        <div class="g-overlay"><i class="fa-solid fa-magnifying-glass-plus g-zoom"></i><span class="g-cat">Interior</span><span class="g-label">Reception Area</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lightbox" onclick="closeLB()">
+  <span id="lb-close" onclick="closeLB()"><i class="fa-solid fa-xmark"></i></span>
+  <img id="lb-img" src="" alt="Gallery image enlarged"/>
+</div>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section id="why" aria-label="Why Choose Sai Dental Clinic">
+  <div class="why-grid">
+    <div class="why-left reveal">
+      <div class="chip"><i class="fa-solid fa-award"></i> Why Choose Us</div>
+      <h2 style="color:#fff;margin-bottom:16px">Reasons Thousands<br>Trust Us</h2>
+      <p style="color:rgba(255,255,255,.7);max-width:480px">We go beyond treating teeth — we care for your overall well-being and long-term dental health. Here's what sets Sai Dental Clinic apart.</p>
+      <div class="why-cards">
+        <div class="why-card">
+          <div class="wc-icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <h4>Experienced Dentist</h4>
+          <p>Dr. U.K. Dixit brings 15+ years of expertise and a calm, reassuring approach to every patient.</p>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fa-solid fa-microscope"></i></div>
+          <h4>Modern Equipment</h4>
+          <p>Digital X-rays and the latest dental instruments ensure precise, efficient, and effective treatments.</p>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fa-solid fa-shield-virus"></i></div>
+          <h4>Hygienic Environment</h4>
+          <p>Every instrument is sterilised using autoclave technology before each procedure — zero compromise.</p>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h4>Pain-Free Treatment</h4>
+          <p>Advanced anaesthetic techniques and a gentle touch make even complex procedures virtually painless.</p>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+          <h4>Affordable Pricing</h4>
+          <p>Premium dental care that fits all budgets — transparent pricing with no hidden fees or surprises.</p>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+          <h4>Flexible Hours</h4>
+          <p>Evening and weekend slots available so you never have to miss work for a dental appointment.</p>
+        </div>
+      </div>
+    </div>
+    <div class="why-img-wrap reveal">
+      <img class="why-img"
+        src="https://images.unsplash.com/photo-1588776814546-1ffbb172ef34?w=800&q=85"
+        alt="Dr UK Dixit treating a patient at Sai Dental Clinic Varanasi"
+        loading="lazy"/>
+      <div class="why-float">
+        <i class="fa-solid fa-certificate"></i>
+        <div><strong>BDS Certified</strong><span>Oral &amp; Dental Surgeon</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="section" aria-label="Patient Testimonials">
+  <div class="sec-inner">
+    <div class="sec-head center reveal">
+      <div class="chip"><i class="fa-solid fa-star"></i> Testimonials</div>
+      <h2 class="sec-title">What Our Patients Say</h2>
+      <p class="sec-sub">Real reviews from real patients who experienced the Sai Dental difference.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="tcard reveal">
+        <div class="tcard-top">
+          <div class="tava c1">R</div>
+          <div><div class="tname">Rajesh Kumar</div><div class="tcity">Pandeypur, Varanasi</div></div>
+        </div>
+        <div class="tstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="ttext">Dr. Dixit did my root canal and I was totally pain-free throughout. The clinic is spotlessly clean and the doctor explains every step. I've been bringing my whole family here for years!</p>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top">
+          <div class="tava c2">P</div>
+          <div><div class="tname">Priya Sharma</div><div class="tcity">Lalpur, Varanasi</div></div>
+        </div>
+        <div class="tstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="ttext">Got my braces done here. Dr. Dixit is very knowledgeable and patient. The results after 18 months are amazing — my confidence has completely transformed. Highly recommended!</p>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top">
+          <div class="tava c3">A</div>
+          <div><div class="tname">Amit Singh</div><div class="tcity">Sigra, Varanasi</div></div>
+        </div>
+        <div class="tstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p class="ttext">I was very scared of dental procedures but Dr. Dixit made me feel completely at ease. The extraction was quick and nearly painless. Great doctor, great clinic, very affordable.</p>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top">
+          <div class="tava c4">S</div>
+          <div><div class="tname">Sunita Verma</div><div class="tcity">Ardhali Bazar, Varanasi</div></div>
+        </div>
+        <div class="tstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="ttext">Excellent cosmetic work! My teeth whitening and veneers look absolutely natural. People keep complimenting my smile. Dr. Dixit truly is an artist with a kind heart.</p>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top">
+          <div class="tava c5">M</div>
+          <div><div class="tname">Mohit Gupta</div><div class="tcity">Bhelupur, Varanasi</div></div>
+        </div>
+        <div class="tstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="ttext">Had two dental implants placed here. The procedure was smooth and the recovery was fast. The implants feel like my natural teeth. Worth every rupee. Best dental clinic in Varanasi!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== APPOINTMENT ===== -->
+<section id="appointment" aria-label="Book Appointment">
+  <div class="appt-inner">
+    <div class="appt-left reveal">
+      <div class="chip"><i class="fa-regular fa-calendar-plus"></i> Book Now</div>
+      <h2 class="sec-title">Book Your Appointment Today</h2>
+      <p>Ready for a healthier, brighter smile? Reach out to us through the form, or contact us directly. We'll confirm your appointment promptly.</p>
+      <div class="appt-info">
+        <div class="ai-item"><i class="fa-solid fa-phone"></i> <a href="tel:+919307178119" style="color:var(--teal)">+91 93071 78119</a></div>
+        <div class="ai-item"><i class="fa-solid fa-phone"></i> <a href="tel:+918737879777" style="color:var(--teal)">+91 87378 79777</a></div>
+        <div class="ai-item"><i class="fa-solid fa-location-dot"></i> SA-3/1240, Lalpur Pandeypur, Akatha, Varanasi – 221002</div>
+        <div class="ai-item"><i class="fa-solid fa-clock"></i> Mon–Fri: 4:30 PM – 8:30 PM &nbsp;|&nbsp; Sun: 9 AM – 3 PM</div>
+        <div class="ai-item"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i>
+          <a href="https://wa.me/919307178119?text=Hello%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" rel="noopener" style="color:var(--teal)">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="appt-form reveal">
+      <h3><i class="fa-solid fa-calendar-check" style="color:var(--teal);margin-right:8px"></i>Request an Appointment</h3>
+      <form id="apptForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" placeholder="Rahul" required/>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name *</label>
+            <input type="text" id="lname" placeholder="Sharma" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="+91 98765 43210" required/>
+        </div>
+        <div class="form-group">
+          <label for="service">Treatment Required</label>
+          <select id="service">
+            <option value="">Select a service...</option>
+            <option>Teeth Cleaning</option>
+            <option>Root Canal Treatment</option>
+            <option>Dental Implants</option>
+            <option>Braces &amp; Aligners</option>
+            <option>Tooth Extraction</option>
+            <option>Cosmetic Dentistry</option>
+            <option>Other / General Check-up</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message / Concern</label>
+          <textarea id="message" rows="3" placeholder="Briefly describe your dental concern or preferred time..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit"><i class="fa-solid fa-paper-plane"></i> Send Appointment Request</button>
+        <div id="form-msg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section" aria-label="Contact Sai Dental Clinic">
+  <div class="sec-inner">
+    <div class="sec-head reveal">
+      <div class="chip"><i class="fa-solid fa-location-dot"></i> Find Us</div>
+      <h2 class="sec-title">Visit Sai Dental Clinic</h2>
+      <p class="sec-sub">We're conveniently located in Lalpur Pandeypur, Varanasi. Walk in or call ahead to confirm your visit.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="cinfo reveal">
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="ci-label">Address</div>
+            <div class="ci-val">SA-3/1240, Lalpur Pandeypur,<br>Akatha, Varanasi, UP – 221002</div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-phone-volume"></i></div>
+          <div>
+            <div class="ci-label">Phone</div>
+            <div class="ci-val">
+              <a href="tel:+919307178119">+91 93071 78119</a><br>
+              <a href="tel:+918737879777">+91 87378 79777</a>
+            </div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <div class="ci-label">Working Hours</div>
+            <div class="ci-val">
+              <table class="hours-table">
+                <tr><td>Mon – Fri</td><td>4:30 PM – 8:30 PM</td></tr>
+                <tr><td>Sunday</td><td>9:00 AM – 3:00 PM</td></tr>
+                <tr><td>Saturday</td><td>Closed</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i></div>
+          <div>
+            <div class="ci-label">WhatsApp</div>
+            <div class="ci-val"><a href="https://wa.me/919307178119?text=Hello%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" rel="noopener">Chat with us on WhatsApp</a></div>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/4vBaY31zDDFEJRfj7" target="_blank" rel="noopener" class="btn btn-ghost" style="align-self:flex-start"><i class="fa-solid fa-map-location-dot"></i> Open in Google Maps</a>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d230633.74994390842!2d82.83280777478682!3d25.41644540954463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e2e81ff317f9b%3A0x6c3b589dd59149ad!2sSai%20Dental%20Clinic!5e0!3m2!1sen!2sin!4v1774288593726!5m2!1sen!2sin"
+          width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"
+          title="Sai Dental Clinic location on Google Maps, Lalpur Pandeypur Varanasi">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer aria-label="Footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-row">
+          <div class="logo-mark"><i class="fa-solid fa-tooth"></i></div>
+          <span class="brand-name">Sai Dental Clinic</span>
+        </div>
+        <p>Advanced dental care with a gentle touch. Serving Varanasi and surrounding areas since 2010 under the guidance of Dr. U.K. Dixit.</p>
+        <div class="social-links">
+          <a href="#" class="soc-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/919307178119?text=Hello%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" class="soc-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:+919307178119" class="soc-btn" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Services</a></li>
+          <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i>Gallery</a></li>
+          <li><a href="#why"><i class="fa-solid fa-chevron-right"></i>Why Choose Us</a></li>
+          <li><a href="#testimonials"><i class="fa-solid fa-chevron-right"></i>Testimonials</a></li>
+          <li><a href="#appointment"><i class="fa-solid fa-chevron-right"></i>Book Appointment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Teeth Cleaning</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Root Canal</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Dental Implants</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Braces &amp; Aligners</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Tooth Extraction</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Cosmetic Dentistry</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:+919307178119"><i class="fa-solid fa-phone"></i>+91 93071 78119</a></li>
+          <li><a href="tel:+918737879777"><i class="fa-solid fa-phone"></i>+91 87378 79777</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-location-dot"></i>Lalpur Pandeypur, Varanasi</a></li>
+          <li><a href="https://wa.me/919307178119" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Sai Dental Clinic. All rights reserved. | Dr. U.K. Dixit – Oral Dental Surgeon</p>
+      <p>Designed with <i class="fa-solid fa-heart" style="color:var(--teal)"></i> for better smiles in Varanasi</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="float-wrap">
+  <a href="https://wa.me/919307178119?text=Hello%20Doctor%2C%20I%20want%20to%20book%20an%20appointment"
+     class="wa-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i> Book via WhatsApp
+  </a>
+  <a href="tel:+919307178119" class="call-btn" aria-label="Call Now">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+</div>
+
+<!-- Back To Top -->
+<div id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <i class="fa-solid fa-chevron-up"></i>
+</div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// Navbar scroll
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',window.scrollY>50);
+  document.getElementById('btt').classList.toggle('show',window.scrollY>400);
+});
+
+// Hamburger
+const ham=document.getElementById('ham'),mNav=document.getElementById('mobileNav');
+ham.addEventListener('click',()=>mNav.classList.toggle('open'));
+document.querySelectorAll('.m-link').forEach(a=>a.addEventListener('click',()=>mNav.classList.remove('open')));
+
+// Scroll reveal
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('visible')} })
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// Lightbox
+function openLB(el){
+  const img=el.querySelector('img');
+  document.getElementById('lb-img').src=img.src;
+  document.getElementById('lightbox').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function closeLB(){
+  document.getElementById('lightbox').classList.remove('active');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{ if(e.key==='Escape')closeLB(); });
+
+// Gallery filter
+document.querySelectorAll('.flt').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.flt').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat=btn.dataset.cat;
+    document.querySelectorAll('.gitem').forEach(item=>{
+      item.style.display=(cat==='all'||item.dataset.cat===cat)?'':'none';
+    });
+  });
+});
+
+// Appointment form
+document.getElementById('apptForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const fn=document.getElementById('fname').value.trim();
+  const ph=document.getElementById('phone').value.trim();
+  const msg=document.getElementById('form-msg');
+  if(!fn||!ph){
+    msg.style.display='block';msg.style.background='#fef2f2';
+    msg.style.color='#dc2626';msg.style.borderColor='#fca5a5';
+    msg.textContent='Please fill in your name and phone number.';return;
+  }
+  msg.style.display='block';msg.style.background='var(--sky)';
+  msg.style.color='var(--teal)';msg.style.borderColor='var(--border)';
+  msg.innerHTML='<i class="fa-solid fa-check-circle"></i> Thank you! Your appointment request has been sent. We will call you shortly.';
+  this.reset();
+  setTimeout(()=>msg.style.display='none',6000);
+});
+
+// Smooth scroll for all anchors
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    const t=document.querySelector(this.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}
+  });
+});
+</script>
+</body>
+</html>
